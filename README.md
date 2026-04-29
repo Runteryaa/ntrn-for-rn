@@ -1,7 +1,7 @@
 # NTRN — Next.js → React Native Converter (v4.1.2)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v4.1.2-0070f3?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Version-v1.0.1-0070f3?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Expo_SDK-55-000?style=for-the-badge&logo=expo" />
   <img src="https://img.shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/AI-Mistral%20%2F%20Gemini-8A2BE2?style=for-the-badge" />
