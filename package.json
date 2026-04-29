@@ -1,6 +1,6 @@
 {
-  "name": "ntrn",
-  "version": "4.1.8",
+  "name": "ntrn-for-rn",
+  "version": "1.0.1",
   "description": "🚀 Professional AI-powered Next.js to React Native converter with intelligent screen creation, never-fail conversion system, comprehensive auto-fix, automatic runtime error fixing, AI assistant, Mistral AI problem-solving, intelligent Shadcn/ui conversion, and guaranteed working Expo SDK 53 apps",
   "type": "module",
   "main": "bin/ntrn.js",
@@ -32,7 +32,7 @@
   "keywords": [
     "nextjs",
     "react-native",
-    "converter", 
+    "converter",
     "expo",
     "typescript",
     "ai-powered",
@@ -45,7 +45,7 @@
     "auto-fixing",
     "cross-platform"
   ],
-  "author": "NTRN Team",
+  "author": "Runterya",
   "license": "MIT",
   "engines": {
     "node": ">=18.0.0"
@@ -56,17 +56,20 @@
     "@babel/traverse": "^7.23.9",
     "@babel/types": "^7.23.9",
     "@google/genai": "^0.7.0",
+    "@google/generative-ai": "^0.24.1",
     "axios": "^1.6.2",
     "chalk": "^5.3.0",
     "commander": "^11.1.0",
     "dotenv": "^16.3.1",
+    "expo": "^55.0.18",
     "figlet": "^1.8.0",
     "fs-extra": "^11.2.0",
     "glob": "^10.3.0",
+    "inquirer": "^9.2.12",
     "minimatch": "^9.0.0",
     "node-fetch": "^3.3.2",
+    "ora": "^7.0.1",
     "prompts": "^2.4.2",
-    "inquirer": "^9.2.12",
-    "ora": "^7.0.1"
+    "react-native": "^0.85.2"
   }
 }
