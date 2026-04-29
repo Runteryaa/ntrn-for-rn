@@ -10,7 +10,7 @@ export class ConversionConfig {
     this.defaultConfig = {
       // AI Model settings
       ai: {
-        model: 'gemini-2.0-flash',
+        model: 'gemini-3.1-flash-high',
         temperature: 0.3,
         maxTokens: 8192,
         batchSize: 5,

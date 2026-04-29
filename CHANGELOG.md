@@ -84,7 +84,7 @@ All notable changes to the NTRN (Next.js to React Native) converter project.
 ### 🧠 **Revolutionary AI-Powered Conversion**
 
 #### ✨ New Features
-- **Dual AI System**: Choose between Mistral AI (primary) and Gemini 2.0 Flash (fallback)
+- **Dual AI System**: Choose between Mistral AI (primary) and Gemini 3.1 Flash High (fallback)
 - **Intelligent Analysis**: Deep project structure understanding before conversion
 - **Professional Converter**: 6-phase conversion process with auto-fixing
 - **API Key Management**: One-time setup with secure .env storage

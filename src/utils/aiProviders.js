@@ -27,9 +27,9 @@ export const AI_PROVIDERS = {
     description: 'Professional React Native development with superior code quality'
   },
   GEMINI: {
-    name: 'Gemini 2.0 Flash',
-    baseUrl: 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent',
-    model: 'gemini-2.0-flash',
+    name: 'Gemini 3.1 Flash High',
+    baseUrl: 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-high:generateContent',
+    model: 'gemini-3.1-flash-high',
     keyName: 'GEMINI_API_KEY',
     recommended: false,
     rateLimit: { rpm: 60, rps: 1 }, // Similar conservative rate
