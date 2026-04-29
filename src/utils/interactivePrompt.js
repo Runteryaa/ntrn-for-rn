@@ -20,7 +20,7 @@ export class InteractivePrompt {
     console.log(chalk.cyan('🤖 NTRN AI Assistant Pro'));
     console.log(chalk.cyan('==========================='));
     console.log(chalk.green('Professional AI assistant for your React Native project'));
-    console.log(chalk.gray('Powered by Mistral AI & Gemini 2.0 Flash\n'));
+    console.log(chalk.gray('Powered by Mistral AI & Gemini 3.1 Flash High\n'));
 
     // Initialize AI Manager
     await aiManager.initialize();
@@ -256,14 +256,14 @@ export class InteractivePrompt {
         message: 'Choose AI provider:',
         choices: [
           { title: '🧠 Mistral AI (Recommended)', value: 'mistral' },
-          { title: '🤖 Gemini 2.0 Flash', value: 'gemini' },
+          { title: '🤖 Gemini 3.1 Flash High', value: 'gemini' },
           { title: '❌ Cancel', value: 'cancel' }
         ]
       });
 
       if (response.provider && response.provider !== 'cancel') {
         await aiManager.switchProvider(response.provider);
-        console.log(chalk.green(`✅ Switched to ${response.provider === 'mistral' ? 'Mistral AI' : 'Gemini 2.0 Flash'}`));
+        console.log(chalk.green(`✅ Switched to ${response.provider === 'mistral' ? 'Mistral AI' : 'Gemini 3.1 Flash High'}`));
       }
     } catch (error) {
       console.log(chalk.red(`❌ Error switching provider: ${error.message}`));

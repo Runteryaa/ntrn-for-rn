@@ -161,7 +161,7 @@ async function runProfessionalConversion() {
     })));
     
     console.log(chalk.cyan('🚀 Professional Next.js to React Native Converter'));
-    console.log(chalk.yellow('Powered by Mistral AI & Gemini 2.0 Flash'));
+    console.log(chalk.yellow('Powered by Mistral AI & Gemini 3.1 Flash High'));
     console.log(chalk.gray('Acting as Senior React Native + Next.js Developer'));
     console.log(chalk.yellow('━'.repeat(60)));
     console.log('');
@@ -291,14 +291,14 @@ async function switchAIProvider() {
       message: 'Choose AI provider:',
       choices: [
         { title: '🧠 Mistral AI (Recommended)', value: 'mistral' },
-        { title: '🤖 Gemini 2.0 Flash', value: 'gemini' },
+        { title: '🤖 Gemini 3.1 Flash High', value: 'gemini' },
         { title: '❌ Cancel', value: 'cancel' }
       ]
     });
 
     if (response.provider && response.provider !== 'cancel') {
       await aiManager.switchProvider(response.provider);
-      console.log(chalk.green(`\n✅ Successfully switched to ${response.provider === 'mistral' ? 'Mistral AI' : 'Gemini 2.0 Flash'}`));
+      console.log(chalk.green(`\n✅ Successfully switched to ${response.provider === 'mistral' ? 'Mistral AI' : 'Gemini 3.1 Flash High'}`));
       console.log(chalk.gray('Your choice has been saved for future conversions.'));
     } else {
       console.log(chalk.yellow('Provider switch cancelled.'));
@@ -346,7 +346,7 @@ program.on('--help', () => {
   console.log('  $ ntrn --prompt           # Interactive AI assistant');
   console.log('');
   console.log(chalk.cyan('Features:'));
-  console.log('  🧠 Professional AI conversion with Mistral AI & Gemini 2.0 Flash');
+  console.log('  🧠 Professional AI conversion with Mistral AI & Gemini 3.1 Flash High');
   console.log('  🔍 Intelligent project analysis and planning');
   console.log('  🔧 Auto-fixing of common React Native issues');
   console.log('  📱 Mobile-first design patterns');
@@ -453,7 +453,7 @@ function showHelpText() {
   console.log('     • Free tier: 1 request/second, 60/min');
   console.log('     • Advanced debugging and optimization');
   console.log('');
-  console.log(chalk.blue('  🔹 Gemini 2.0 Flash    Fast and reliable conversion'));
+  console.log(chalk.blue('  🔹 Gemini 3.1 Flash High    Fast and reliable conversion'));
   console.log('     • Quick Next.js analysis and conversion');
   console.log('     • Free tier: 60 requests/min');
   console.log('     • Good for simple projects\n');

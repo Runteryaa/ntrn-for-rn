@@ -62,7 +62,7 @@ if (!API_KEY) {
 }
 
 const GEMINI_ENDPOINT =
-  'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent';
+  'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-high:generateContent';
 
 // Specialized prompts for different file types
 const SPECIALIZED_PROMPTS = {
