@@ -4703,12 +4703,12 @@ Provide ONLY the fixed code. No explanations.`;
 
   async checkTextWrapping(results) {
     // Basic check for text wrapping (simplified)
-    for (const result of results) {
+    const checks = results.map(async (result) => {
       if (result.success && result.outputFile) {
         const filePath = path.join(this.outputPath, result.outputFile);
         if (await fs.exists(filePath)) {
           const content = await fs.readFile(filePath, 'utf-8');
-          
+
           // Simple regex to find text that might not be wrapped
           const suspiciousText = />[\s]*[a-zA-Z]/g;
           if (suspiciousText.test(content) && !content.includes('<Text>')) {
@@ -4716,9 +4716,11 @@ Provide ONLY the fixed code. No explanations.`;
           }
         }
       }
-    }
-    
-    return true;
+      return true;
+    });
+
+    const outcomes = await Promise.all(checks);
+    return outcomes.every((outcome) => outcome === true);
   }
 
   async checkNavigationStructure(results) {
