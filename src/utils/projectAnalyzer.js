@@ -66,21 +66,33 @@ export class ProjectAnalyzer {
       this.hookDir
     ]);
 
-    for (const filePath of allFiles) {
-      if (this.isValidFile(filePath)) {
+    const validFiles = allFiles.filter(filePath => this.isValidFile(filePath));
+    const batchSize = 50;
+
+    for (let i = 0; i < validFiles.length; i += batchSize) {
+      const batch = validFiles.slice(i, i + batchSize);
+
+      const batchResults = await Promise.all(batch.map(async (filePath) => {
         const content = await fs.readFile(filePath, 'utf-8');
         const relativePath = path.relative(this.nextjsPath, filePath);
-        
-        analysis.files.push(relativePath);
-        analysis.fileContents.set(relativePath, content);
-        
-        // Analyze imports
         const imports = this.extractImports(content);
-        analysis.importGraph.set(relativePath, imports);
 
-        // Categorize components
-        if (relativePath.startsWith('components/')) {
-          analysis.components.push(relativePath);
+        return {
+          relativePath,
+          content,
+          imports,
+          isComponent: relativePath.startsWith('components/')
+        };
+      }));
+
+      // Process results in order to ensure deterministic behavior
+      for (const result of batchResults) {
+        analysis.files.push(result.relativePath);
+        analysis.fileContents.set(result.relativePath, result.content);
+        analysis.importGraph.set(result.relativePath, result.imports);
+
+        if (result.isComponent) {
+          analysis.components.push(result.relativePath);
         }
       }
     }
